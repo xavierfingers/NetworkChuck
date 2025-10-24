@@ -1,3 +1,2 @@
 #!/bin/bash
-
-echo "Hey"
+echo "Hey! How are you?"
